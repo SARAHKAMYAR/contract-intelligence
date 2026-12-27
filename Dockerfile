@@ -2,7 +2,7 @@
 # Run:  docker run --rm -p 127.0.0.1:8000:8000 -e GEMINI_API_KEY -e DOCINTEL_API_KEYS docintel
 #       (127.0.0.1 keeps it off your network; DOCINTEL_API_KEYS: 16+ random characters)
 # Secrets come only from the environment at run time: .env is excluded from the image (.dockerignore).
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 # tesseract: local OCR fallback for pages without a text layer (Apple Vision is macOS only)
 RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr \
